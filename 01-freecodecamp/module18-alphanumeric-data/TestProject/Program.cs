@@ -77,7 +77,6 @@ namespace AlphaData
             Console.WriteLine("\nHere's a quick comparison:\n");
 
             string comparisonMessage = "";
-
             comparisonMessage = currentProduct.PadRight(20);
             comparisonMessage += String.Format("{0:P}", currentReturn).PadRight(10);
             comparisonMessage += String.Format("{0:C}", currentProfit).PadRight(20);
